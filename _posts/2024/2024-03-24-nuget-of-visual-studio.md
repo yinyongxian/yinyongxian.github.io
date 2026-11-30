@@ -13,7 +13,7 @@ title: Nuget of Visual Studio
 Tools > Options > NuGet Package Manager > Package Source
 ```
 <br>
-  
+
 ```text
 https://api.nuget.org/v3/index.json
 ```
