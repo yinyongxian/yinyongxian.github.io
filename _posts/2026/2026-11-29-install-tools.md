@@ -40,7 +40,6 @@ winget install --id Snipaste.Snipaste -e
 ```sh
 winget install --id Microsoft.VisualStudioCode.Insiders -e
 ```
-
   
 <br>
 <div class="datenote">
